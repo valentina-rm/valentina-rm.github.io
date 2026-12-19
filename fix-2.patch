@@ -1,0 +1,139 @@
+diff --git a/_layouts/default.html b/_layouts/default.html
+index e83b008..e78183e 100644
+--- a/_layouts/default.html
++++ b/_layouts/default.html
+@@ -20,7 +20,7 @@
+     </div>
+     <div class="nav-links">
+       <a href="/">Home</a>
+-      <a href="/about/">About</a>
++      <a href="/ai/">AI</a>
+     </div>
+   </nav>
+   <main class="page-content">
+diff --git a/about.markdown b/about.markdown
+deleted file mode 100644
+index b5fac91..0000000
+--- a/about.markdown
++++ /dev/null
+@@ -1,21 +0,0 @@
+----
+-layout: page
+-title: About
+-permalink: /about/
+----
+-
+-I'm a climate finance practitioner with 15+ years across investment banking, asset management and institutional investor strategy.
+-
+-My work sits where climate risk, capital markets and institutional decision making meet. I believe the gap between climate science and capital allocation is, at heart, a translation problem. That is the problem I work on.
+-
+-Today I am Associate Director, Investor Strategies at IIGCC, an investor network of 400+ members representing more than €65 trillion in assets. I lead implementation guidance for the Net Zero Investment Framework and the Climate Resilience Investment Framework, and I chair our internal committee on AI use cases.
+-
+-Before IIGCC I was Deputy Head of Natural Capital at CrossBoundary, a Senior Climate Finance Consultant at Genesis Analytics working across Africa and MENA, and a Senior Associate in capital markets at Bancolombia Investment Banking in Colombia, where I originated and executed more than $2bn in transactions. I began my career as an economist in Grupo Bancolombia's research team.
+-
+-**CFA Charterholder. MSc Philosophy & Public Policy, LSE. Born in Medellín. Based in London.**
+-
+-I work in English and Spanish, and I have working proficiency in French.
+-
+----
+-
+-If you'd like to talk about climate risk, capital markets or how institutions change, [get in touch](mailto:valentina.ramirez.m@protonmail.com) or [find me on LinkedIn](https://www.linkedin.com/in/valentinaramirezmontoya/).
+diff --git a/ai.markdown b/ai.markdown
+new file mode 100644
+index 0000000..f8996a7
+--- /dev/null
++++ b/ai.markdown
+@@ -0,0 +1,23 @@
++---
++layout: page
++title: AI in practice
++permalink: /ai/
++---
++
++<p class="subtitle">Chair IIGCC's internal committee exploring AI use cases</p>
++
++I am interested in how AI can make investment work sharper without weakening oversight. In my experience it already helps teams retrieve and analyse large volumes of information, surface patterns from past work and scale parts of analysis. Where the cost of error is high, it still needs strong human judgment. That is the line I try to hold in everything below.
++
++At IIGCC I lead our conversation about AI with members, and the development of AI-enabled approaches to scale climate risk analysis and support capital allocation decisions that investors can act on.
++
++<p class="subtitle subtitle-section">Created this personal website with Claude, an AI assistant</p>
++
++I used Claude to create my personal website, drafting copy and layouts and testing changes before publishing. Every fact was checked against my CV, and every design and editorial decision was mine. It is a small, practical example of the working style I believe in: let the tool do the heavy lifting, and keep judgment with the person accountable.
++
++## Coming next
++
++I am planning an AI agent that explores possible futures and how climate risks may affect different asset classes. I will share it here when it is ready.
++
++## Learning
++
++**Introduction to AI in Finance**, Corporate Finance Institute, 2026 (completed).
+diff --git a/assets/css/style.css b/assets/css/style.css
+index 55d5b4a..1efac5e 100644
+--- a/assets/css/style.css
++++ b/assets/css/style.css
+@@ -44,3 +44,7 @@ hr { border: none; border-top: 0.5px solid #A5D6A7; margin: 28px 0; }
+ .timeline .edu { color: #3E5266; }
+ .timeline .edu .tl-year { color: #4E7A4A; }
+ .timeline .edu .tl-where { color: #6F8AA6; }
++.tl-note { font-size: 13px; color: #5C6B58; }
++.site-name + * h1, .post-header h1 { margin-top: 28px; }
++.subtitle { font-weight: 700; color: #1A7A36; font-size: 16px; margin: -4px 0 18px; }
++.subtitle-section { margin-top: 32px; }
+diff --git a/index.markdown b/index.markdown
+index 546ccf8..869b58a 100644
+--- a/index.markdown
++++ b/index.markdown
+@@ -9,28 +9,24 @@ London, UK
+ I help institutional investors turn climate risk into decisions about where capital goes. I have spent 15+ years across investment banking, asset management and institutional investor strategy, and I have worked on climate and sustainable finance since 2021.
+ 
+ <ul class="timeline">
+-  <li class="edu"><span class="tl-year">2011</span><span class="tl-what">Bachelor in Economics, Quantitative economics track <span class="tl-where">· EAFIT, Colombia</span></span></li>
+-  <li><span class="tl-year">2010–12</span><span class="tl-what">Macro research <span class="tl-where">· Grupo Bancolombia</span></span></li>
+-  <li><span class="tl-year">2012–16</span><span class="tl-what">Asset management <span class="tl-where">· Grupo Bancolombia</span><span class="tl-sub edu">Postgraduate in Financial Management <span class="tl-where">· Universidad de Los Andes, 2013</span></span></span></li>
+-  <li class="edu"><span class="tl-year">2017</span><span class="tl-what">MSc Philosophy &amp; Public Policy <span class="tl-where">· London School of Economics</span></span></li>
+-  <li><span class="tl-year">2017–21</span><span class="tl-what">M&amp;A, DCM, Structured Finance <span class="tl-where">· Bancolombia Investment Banking (Grupo Cibest)</span><span class="tl-sub edu">CFA Charterholder <span class="tl-where">· CFA Institute, 2019</span></span></span></li>
+-  <li><span class="tl-year">2021–22</span><span class="tl-what">Climate finance advisory, Africa &amp; MENA <span class="tl-where">· Genesis Analytics</span></span></li>
++  <li class="tl-now"><span class="tl-year">2023–now</span><span class="tl-what">Associate Director, Investor Strategies <span class="tl-where">· Institutional Investors Group on Climate Change (IIGCC)</span><span class="tl-sub tl-note">Earlier at IIGCC: Senior Specialist, Public Markets, then Head of Climate Strategy Implementation</span></span></li>
+   <li><span class="tl-year">2022–23</span><span class="tl-what">Natural capital advisory and structuring, Africa &amp; Latin America <span class="tl-where">· CrossBoundary</span></span></li>
+-  <li class="tl-now"><span class="tl-year">2023–now</span><span class="tl-what">Climate Strategy Implementation, Investor Strategies <span class="tl-where">· Institutional Investors Group on Climate Change (IIGCC)</span></span></li>
++  <li><span class="tl-year">2021–22</span><span class="tl-what">Climate finance advisory, Africa &amp; MENA <span class="tl-where">· Genesis Analytics</span></span></li>
++  <li><span class="tl-year">2017–21</span><span class="tl-what">M&amp;A, DCM, Structured Finance <span class="tl-where">· Bancolombia Investment Banking (Grupo Cibest)</span><span class="tl-sub edu">CFA Charterholder <span class="tl-where">· CFA Institute, 2019</span></span></span></li>
++  <li class="edu"><span class="tl-year">2017</span><span class="tl-what">MSc Philosophy &amp; Public Policy <span class="tl-where">· London School of Economics</span></span></li>
++  <li><span class="tl-year">2012–16</span><span class="tl-what">Asset management <span class="tl-where">· Grupo Bancolombia</span><span class="tl-sub edu">Postgraduate in Financial Management <span class="tl-where">· Universidad de Los Andes, 2013</span></span></span></li>
++  <li><span class="tl-year">2010–12</span><span class="tl-what">Macro research <span class="tl-where">· Grupo Bancolombia</span></span></li>
++  <li class="edu"><span class="tl-year">2011</span><span class="tl-what">Bachelor in Economics, Quantitative economics track <span class="tl-where">· EAFIT, Colombia</span></span></li>
+ </ul>
+ 
+ ---
+ 
+-## What I do now
+-
+-At IIGCC I lead implementation guidance for the Net Zero Investment Framework and the Climate Resilience Investment Framework, which 100+ institutional investors have adopted. Our network has 400+ members with more than €65 trillion in assets under management.
+-
+-I also chair IIGCC's internal committee on AI use cases, and I lead our conversation about AI with members.
+-
+ ## Where I've been
+ 
+-### IIGCC · 2023 to present
+-I have delivered 15+ implementation tools for investors, from asset class recommendations to data and vendor catalogues and thematic guidance on nature, climate solutions and emerging markets. I advise pension funds, asset managers and data providers on bringing transition and physical climate risk into portfolio construction, risk management and stewardship.
++### IIGCC · Associate Director, Investor Strategies · 2023 to present
++I lead implementation guidance for the Net Zero Investment Framework and the Climate Resilience Investment Framework, now adopted by **100+ institutional investors** in a network of **400+ members** with more than **€65 trillion** in assets under management. I have delivered and overseen **15+ implementation tools**, building some myself and leading junior colleagues on others. They range from asset class recommendations to data and vendor catalogues and thematic guidance on nature, climate solutions and emerging markets. I co-authored research on how UK pension schemes differ in their ability to invest in emerging markets, based on interviews with **18 CIOs** of UK pension funds. I also chair IIGCC's internal committee on AI use cases ([more on my AI work](/ai/)).
++
++I joined IIGCC as Senior Specialist, Public Markets, then led Climate Strategy Implementation, and today I lead a team of **6 professionals**.
+ 
+ ### CrossBoundary · Deputy Head, Natural Capital · 2022 to 2023
+ I advised on nature-based investments across Africa and Latin America, covering debt, equity and long-term offtake structures, and ran due diligence on carbon and natural capital projects. I co-designed and led fundraising for The Fund for Nature, a blended finance vehicle for carbon projects with community benefits.
+@@ -39,11 +35,8 @@ I advised on nature-based investments across Africa and Latin America, covering
+ I advised financial and public sector clients across Africa and MENA on climate finance strategy and financing solutions. I designed and delivered climate financial risk training for the South African Reserve Bank.
+ 
+ ### Bancolombia Investment Banking · Senior Associate, Capital Markets · 2017 to 2021
+-I originated and executed more than $2bn in debt capital markets and structured finance deals, including labelled bonds, partially guaranteed bonds and loan securitisations. As project manager I took 9 transactions through structuring and execution, and I advised on M&A in infrastructure, banking and insurance.
++I originated and executed more than **$2bn** in debt capital markets and structured finance deals, including labelled bonds, partially guaranteed bonds and loan securitisations. As project manager I took **9 transactions** through structuring and execution, originated **10+ opportunities** across DCM and M&A, and achieved **10/10 client satisfaction** on flagship mandates. I also advised on M&A in infrastructure, banking and insurance.
+ 
+ ### Grupo Bancolombia Asset Management · 2010 to 2016
+-I started as an intern in the research team and became a senior economist, winning the firm's exemplary performance award twice. I then supported investment strategy for an $8.2bn asset management platform and trained more than 300 institutional and private banking professionals.
+-
+----
++I started as an intern in the macro research team and became a senior economist, winning the firm's exemplary performance award **twice**. I then supported investment strategy for an **$8.2bn** asset management platform and trained more than **300** institutional and private banking professionals.
+ 
+-[Connect on LinkedIn](https://www.linkedin.com/in/valentinaramirezmontoya/) · [Email me](mailto:valentina.ramirez.m@protonmail.com)
