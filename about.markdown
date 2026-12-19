@@ -4,18 +4,18 @@ title: About
 permalink: /about/
 ---
 
-I'm a climate finance practitioner with 15+ years across investment banking, asset management, and institutional investor strategy.
+I'm a climate finance practitioner with 15+ years across investment banking, asset management and institutional investor strategy.
 
-My work sits at the intersection of physical climate risk, capital markets, and the institutional plumbing that determines whether climate insights become actual allocation decisions. I believe the gap between climate science and capital movement is fundamentally a translation problem — and that's the problem I work on.
+My work sits where climate risk, capital markets and institutional decision making meet. I believe the gap between climate science and capital allocation is, at heart, a translation problem. That is the problem I work on.
 
-Currently I lead climate strategy implementation at IIGCC, a European institutional investor network representing 400+ members and €65tn in AUM. I architected the Climate Risk Integration Framework (CRIF), developed the first insurer-investor alignment programme, and lead our AI-as-enabler strategy for institutional climate integration.
+Today I am Associate Director, Investor Strategies at IIGCC, an investor network of 400+ members representing more than €65 trillion in assets. I lead implementation guidance for the Net Zero Investment Framework and the Climate Resilience Investment Framework, and I chair our internal committee on AI use cases.
 
-Before IIGCC: Deputy Head of Natural Capital at CrossBoundary, Senior Climate Finance Consultant at Genesis Analytics (Senegal, Uganda, Egypt, South Africa), and structured finance at Bancolombia where I built a $2bn+ transaction track record in debt capital markets across Latin America.
+Before IIGCC I was Deputy Head of Natural Capital at CrossBoundary, a Senior Climate Finance Consultant at Genesis Analytics working across Africa and MENA, and a Senior Associate in capital markets at Bancolombia Investment Banking in Colombia, where I originated and executed more than $2bn in transactions. I began my career as an economist in Grupo Bancolombia's research team.
 
-**CFA Charterholder. MSc from LSE. Born in Medellín. Based in London.**
+**CFA Charterholder. MSc Philosophy & Public Policy, LSE. Born in Medellín. Based in London.**
+
+I work in English and Spanish, and I have working proficiency in French.
 
 ---
 
-I've spoken at COP, PRI in Person, LCAW, GIIN, and the House of Lords. I write about climate risk, capital markets, and the architecture of institutional change.
-
-If you want to talk about any of that — [get in touch](mailto:valentina.ramirez.m@protonmail.com).
+If you'd like to talk about climate risk, capital markets or how institutions change, [get in touch](mailto:valentina.ramirez.m@protonmail.com) or [find me on LinkedIn](https://www.linkedin.com/in/valentinaramirezmontoya/).
